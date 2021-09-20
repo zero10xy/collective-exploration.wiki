@@ -1,0 +1,1 @@
+This Wiki is about allowing the "Devs for hire&jobs" community to build a collaborative knowledge base to make the community better for all members.
