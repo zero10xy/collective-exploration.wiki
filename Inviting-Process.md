@@ -1,12 +1,12 @@
 # lookinfg [for-hire]
-* Hi,
+* Hi,<br>
 * i read your message about [for-hire]
 
 We just open a new discord server for dev to get hire and jobs<br>
 You can post your [for-hire] info there so others can reach you
 
-Link: https://discord.gg/awHZtSf89q
-If you need any help welcome to tell me_
+Link: https://discord.gg/awHZtSf89q<br>
+If you need any help welcome to tell me<br>
 Wish you the best my friend
 ***
 # looking [hiring]
