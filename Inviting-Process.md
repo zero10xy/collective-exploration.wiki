@@ -1,20 +1,12 @@
-# test
-
-ajsckjvfs\
-aksvjaksfjvlk
-aksvkasv
-kasjvasv
-
-
 # lookinfg [for-hire]
-Hi,<br>
+Hi,\
 i read your message about [for-hire]
 
-We just open a new discord server for dev to get hire and jobs<br>
+We just open a new discord server for dev to get hire and jobs\
 You can post your [for-hire] info there so others can reach you
 
-Link: https://discord.gg/awHZtSf89q<br>
-If you need any help welcome to tell me<br>
+Link: https://discord.gg/awHZtSf89q\
+If you need any help welcome to tell me\
 Wish you the best my friend
 ***
 # looking [hiring]
