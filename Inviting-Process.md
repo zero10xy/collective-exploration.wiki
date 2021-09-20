@@ -1,4 +1,4 @@
-# lookinfg [for-hire]
+# looking [for-hire]
 Hi,\
 i read your message about [for-hire]
 
