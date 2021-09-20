@@ -1,27 +1,11 @@
 # lookinfg [for-hire]
 Hi,
 i read your message about [for-hire]
-
+`
 We just open a new discord server for dev to get hire and jobs
-`ff`
-`ff`
-f`ff`
-ff`ff`ff
-`
-ffsdfsdf
-sdfsdf
-sdfsdf
-`
 
-`
-sdf
-sdfsdf
-s`sdfsdf`dfs
-sdf
-
-`
 You can post your [for-hire] info there so others can reach you
-
+`
 Link: https://discord.gg/awHZtSf89q
 
 If you need any help welcome to tell me
