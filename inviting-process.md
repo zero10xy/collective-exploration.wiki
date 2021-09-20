@@ -31,10 +31,6 @@ We just open a public GitHub repo for the community to share their projects so c
 
 You are welcome to join and pull request your project there if you like
 
-Pages:
+Pages: https://zero10xy.github.io/collective-exploration/
 
-https://zero10xy.github.io/collective-exploration/
-
-GitHub:
-
-https://github.com/zero10xy/collective-exploration
+GitHub: https://github.com/zero10xy/collective-exploration
