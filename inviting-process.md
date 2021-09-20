@@ -28,9 +28,13 @@ Wish you the best my friend
 ***
 # Github collective exploration
 We just open a public GitHub repo for the community to share their projects so clients can see devs skills to get hired
+
 You are welcome to join and pull request your project there if you like
 
 Pages:
+
 https://zero10xy.github.io/collective-exploration/
+
 GitHub:
+
 https://github.com/zero10xy/collective-exploration
