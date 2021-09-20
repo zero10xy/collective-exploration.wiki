@@ -1,1 +1,1 @@
-This Wiki is about allowing the "Devs for hire&jobs" community to build an open-source collaborative knowledge base to make the community better for all members.
+This Wiki is about allowing the "Devs For Hire&Jobs" community to build an open-source collaborative knowledge base to make the community better for all members.
