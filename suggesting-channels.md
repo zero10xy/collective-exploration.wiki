@@ -1,16 +1,16 @@
-Yo channel :slight_smile:
-Market resourch
+Yo channel
+Market research
 Marketing
-Collective open source projects :slight_smile:
+Collective open source projects
 server-bump
 
 marketing-n-promotion channel
 
 business friends
 business ideas
-AMA (ask me anything) channel
 recommendation channel (work dev/clients recommending each other)
 
+AMA (ask me anything) channel
 ask-me-anything
 ask-the-community-anything
 
@@ -45,7 +45,7 @@ share-your-life-journey-experience?
 
 report - warning/ban alerts
 report - Temporary detention room to hold scammer suspect by keeping making damage
-report - gatekeeper - to get request to unban or asking about decision in case of reporting
+report - gatekeeper - to get requests to unban or asking about decisions in case of reporting
 
 Community Updates Channel
 Default notification to Mention Only Channel
@@ -64,10 +64,11 @@ technical support group
 Customer Service
 Resolve customer issues
 community environment
-reward channels - get rewards like other exclusive offers including airdrops and token sales, great place to promote real values and exclusive sales, prizes or special discounts
+reward channels - get rewards like other exclusive offers including airdrops and token sales, a great place to promote real values and exclusive sales, prizes, or special discounts
 real-time progress reports
 exclusive sales - One way to build an engaged community on Discord is to provide exclusive sales only to community members
 
 
 
-Collective coding - open source on github for all comuunity to work on :slight_smile: about some experiments projects - just for fan :slight_smile:
+Collective coding - open-source on GitHub for all the community to work on
+about some experiments projects - just for fun 😃 
