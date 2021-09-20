@@ -67,8 +67,6 @@
 * reward channels - get rewards like other exclusive offers including airdrops and token sales, a great place to promote real values and exclusive sales, prizes, or special discounts
 * real-time progress reports
 * exclusive sales - One way to build an engaged community on Discord is to provide exclusive sales only to community members
-
 ***
-
 * Collective coding - open-source on GitHub for all the community to work on
 * about some experiments projects - just for fun 😃 
