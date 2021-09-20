@@ -1,4 +1,4 @@
-===lookinfg [for-hire]===
+# ===lookinfg [for-hire]===
 Hi
 I read your message about [for-hire]
 
@@ -8,10 +8,8 @@ You can post your [for-hire] info there so others can reach you
 Link: https://discord.gg/awHZtSf89q
 If you need any help welcome to tell me
 Wish you the best my friend
-
 ***
-
-===looking [hiring]===
+# ===looking [hiring]===
 Hi
 I read your message about [hiring]
 
@@ -21,10 +19,8 @@ You can post your [hiring] info there so others can reach you
 Link: https://discord.gg/awHZtSf89q
 If you need any help welcome to tell me
 Wish you the best my friend
-
 ***
-
-===Github collective exploration===
+# ===Github collective exploration===
 We just open a public GitHub repo for the community to share their projects so clients can see devs skills to get hired
 You are welcome to join and pull request your project there if you like
 
