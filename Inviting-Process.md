@@ -1,5 +1,5 @@
 # lookinfg [for-hire]
-Hi,<br>
+Hi,\
 i read your message about [for-hire]
 
 We just open a new discord server for dev to get hire and jobs\
@@ -10,17 +10,14 @@ If you need any help welcome to tell me\
 Wish you the best my friend
 ***
 # looking [hiring]
-Hi,
+Hi,\
 i read your message about [hiring]
 
-We just open a new discord server for dev to get hire and jobs
-
+We just open a new discord server for dev to get hire and jobs\
 You can post your [hiring] info there so others can reach you
 
-Link: https://discord.gg/awHZtSf89q
-
-If you need any help welcome to tell me
-
+Link: https://discord.gg/awHZtSf89q  
+If you need any help welcome to tell me\
 Wish you the best my friend
 ***
 # Github collective exploration
