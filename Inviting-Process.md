@@ -2,7 +2,7 @@
 * Hi,
 * i read your message about [for-hire]
 
-We just open a new discord server for dev to get hire and jobs<br>
+We just open a new discord server for dev to get hire and jobs
 You can post your [for-hire] info there so others can reach you
 
 * Link: https://discord.gg/awHZtSf89q
