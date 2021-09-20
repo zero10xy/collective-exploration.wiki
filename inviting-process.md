@@ -1,4 +1,4 @@
-# ===lookinfg [for-hire]===
+# lookinfg [for-hire]
 Hi,
 i read your message about [for-hire]
 
@@ -12,7 +12,7 @@ If you need any help welcome to tell me
 
 Wish you the best my friend
 ***
-# ===looking [hiring]===
+#looking [hiring]
 Hi,
 i read your message about [hiring]
 
