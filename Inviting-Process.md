@@ -1,5 +1,5 @@
 # lookinfg [for-hire]
-Hi,\
+Hi,<br>
 i read your message about [for-hire]
 
 We just open a new discord server for dev to get hire and jobs\
