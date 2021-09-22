@@ -2,7 +2,7 @@
 
 This wiki is in the making...anyone can contribute.
 
-Discord community
+Discord community\
 Link: https://discord.gg/awHZtSf89q
 
 # list
