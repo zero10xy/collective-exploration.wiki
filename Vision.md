@@ -1,1 +1,1 @@
-# Welcome to the internet of work
+# Welcome to The Internet of Work
