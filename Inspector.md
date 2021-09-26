@@ -9,7 +9,7 @@ When you see a member post a message in the wrong channel, you can do:
 
 ***
 
-The DM message to the member relate to posing in wrong channel:
+The DM message script to send to the member relate of posing in the wrong channel:
 
 Hi @member,\
 i see your message that you post on [for-hire] channel, but the message you post is hiring.\
