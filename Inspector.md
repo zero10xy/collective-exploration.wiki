@@ -2,10 +2,10 @@
 
 ***
 
-When you see a member post a message in the wrong channel, you can do:\
+When you see a member post a message in the wrong channel, you can do:
 1. react to the post with ⚠️
-2. send the message url link into the #team-crm channel\
-3. send the member DM about it\
+2. send the message url link into the #team-crm channel
+3. send the member DM about it
 
 ***
 
