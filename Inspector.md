@@ -1,4 +1,6 @@
-🧑‍🔧 - Inspector\
+🧑‍🔧 - Inspector
+
+***
 
 Hi @member,\
 i see your message that you post on [for-hire] channel, but the message you post is hiring.\
