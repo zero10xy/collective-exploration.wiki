@@ -1,4 +1,4 @@
-# :mechanic: - Inspector
+:mechanic: - Inspector
 
 ***
 
