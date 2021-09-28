@@ -13,3 +13,5 @@
 - (*)
 - Respect, Integrity and Courage.
 ```
+
+:scales: 
