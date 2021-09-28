@@ -1,4 +1,4 @@
-Notes:\
+update on = 28/9/21 15:12\
 Counting KPI:\
 Humans: 364\
 Avrage online: ~100\
