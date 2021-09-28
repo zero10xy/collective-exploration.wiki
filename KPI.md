@@ -1,6 +1,7 @@
 # Status
 
-Counting KPI: (update on = 28/9/21 15:12)
+Counting KPI:
+(update on = 28/9/21 15:12)
 * Humans: 364
 * Avrage online: ~100
 * Team: 15
