@@ -13,3 +13,4 @@ Link: https://discord.gg/awHZtSf89q
 * [[Suggesting Roles]]
 * [Q&A](https://github.com/zero10xy/collective-exploration/wiki/Q&A)
 * [[Inspector]]
+* [[KPI]]
