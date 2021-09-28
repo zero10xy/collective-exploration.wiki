@@ -8,10 +8,8 @@
 - by enabling new work opportunities and win-win collaborations,
 - for and between Devs&Clients to improve the lives of all.
 ```
-:gem:**Our Values as a community**:scales:
+:gem:**Our Values as a community**
 ```fix
 - (*)
 - Respect, Integrity and Courage.
 ```
-
-:scales: 
