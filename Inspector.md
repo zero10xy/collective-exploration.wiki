@@ -14,10 +14,10 @@ to send to the member relate of posing in the wrong channel:
 
 ***
 
-Hi @\
-i see your message that you post on that channel, but the message is not related to this channel.\
-Please remove this post in that channel and repost it at the correct channel and update that it has done or else it will be removed.\
-⚠️\
+⚠️Warning\
+You posted at the wrong channel\
+Please remove this post from that channel and repost it at the correct channel and update that it has been done or else it will be removed.\
 have a good day\
 ref:
+
 ***
