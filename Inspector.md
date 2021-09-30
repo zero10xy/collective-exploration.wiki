@@ -4,12 +4,12 @@
 
 When you see a member post a message in the wrong channel, you can do this 3 steps:
 1. React ⚠️ to the post
-2. Send the message url link to the [#team-crm-inspector channel](https://discord.com/channels/880546729349488741/892101220196569138)
-3. Send the member DM about it, with the following message script and with the copy link URL ref of the message he posted:
+2. Send the message link URL to the [#team-crm-inspector channel](https://discord.com/channels/880546729349488741/892101220196569138)
+3. Send DM to the member with the following message script:
 ***
 ⚠️Warning\
 You posted at the wrong channel.\
-Please remove this post from that channel and repost it at the correct channel and update that it has been done or else it will be removed.\
+Please remove it and repost at the correct channel or it will be removed.\
 Have a good day.\
 ref = 
 ***
