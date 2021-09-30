@@ -18,6 +18,6 @@ Hi @\
 i see your message that you post on that channel, but the message is not related to this channel.\
 Please remove this post in that channel and repost it at the correct channel and update that it has done or else it will be removed.\
 ⚠️\
-have a good day
+have a good day\
 ref:\
 ***
