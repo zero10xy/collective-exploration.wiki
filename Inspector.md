@@ -15,17 +15,10 @@ to send to the member relate of posing in the wrong channel:
 ***
 
 Hi @\
-i see your message that you post on [for-hire] channel, but the message you post is hiring.\
-Please remove this post in that channel and repost it at [hiring] channel and update that it has done or else it will be removed.\
+i see your message that you post on that channel, but the message is not related to this channel.\
+Please remove this post in that channel and repost it at the correct channel and update that it has done or else it will be removed.\
 ref = (messagelinkURL)\
 ⚠️\
 have a good day
 
 ***
-
-Hi @\
-i see your message that you post on [hiring] channel, but the message you post is for-hire.\
-Please remove this post in that channel and repost it at [for-hire] channel and update that it has done or else it will be removed.\
-ref = (messagelinkURL)\
-⚠️\
-have a good day
