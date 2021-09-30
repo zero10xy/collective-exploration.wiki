@@ -1,4 +1,4 @@
-# looking [for-hire]
+# Inviting new devs = looking [for-hire]
 Hi,\
 i read your message about [for-hire]
 
@@ -9,7 +9,7 @@ Link: https://discord.gg/awHZtSf89q
 If you need any help welcome to tell me\
 Wish you the best my friend
 
-# looking [hiring]
+# Inviting new Clients = looking [hiring]
 Hi,\
 i read your message about [hiring]
 
