@@ -12,5 +12,4 @@ You posted at the wrong channel.\
 Please remove this post from that channel and repost it at the correct channel and update that it has been done or else it will be removed.\
 Have a good day.\
 ref = 
-
 ***
