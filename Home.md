@@ -1,6 +1,6 @@
 # Welcome to The Collective-Exploration Wiki!
 
-This wiki is in the making... anyone can contribute. (September 2021)
+This wiki is in the making... anyone can contribute. (October 2021)
 
 Discord community\
 Link: https://discord.gg/awHZtSf89q
