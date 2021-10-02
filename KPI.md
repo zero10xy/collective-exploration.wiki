@@ -1,7 +1,6 @@
 # Status
 
-Counting KPI:\
-(update on = 2/10/21)
+Counting KPI: (update on = 2/10/21)
 * Humans/community members = 411
 * Team members = 20
 * Squads = 1
