@@ -2,8 +2,6 @@
 * Market research
 * Marketing
 * Collective open source projects
-* server-bump
-* experimental ideas
 ***
 * marketing-n-promotion channel
 ***
