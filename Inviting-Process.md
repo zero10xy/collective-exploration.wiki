@@ -27,9 +27,12 @@ You are welcome to join and pull request your project there if you like
 Pages: https://zero10xy.github.io/collective-exploration  
 GitHub: https://github.com/zero10xy/collective-exploration
 
+***
+
 # Inviter Squad Q&A
 Q: Where is my invite link?\
 A: To generate your own link, click on the "Invite People" button, and in the settings set to:
 - EXPIRE AFTER = Never
 - MAX NUMBER OF USES = No limit
+
 ***
