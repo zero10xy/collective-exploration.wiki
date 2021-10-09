@@ -1,4 +1,16 @@
-# Learn 
+# Learn
+
+# Learn JavaScript (JS)
+* https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/basic-javascript/
+* https://developer.mozilla.org/en-US/docs/Web/JavaScript
+* https://developer.mozilla.org/en-US/docs/Learn/JavaScript
+* https://javascript.info/
+* https://www.youtube.com/watch?v=PkZNo7MFNFg&ab_channel=freeCodeCamp.org
+* https://www.youtube.com/watch?v=3PHXvlpOkf4&ab_channel=freeCodeCamp.org
+* https://www.youtube.com/watch?v=W6NZfCO5SIk&ab_channel=ProgrammingwithMosh
+* https://www.youtube.com/watch?v=Qqx_wzMmFeA&ab_channel=CleverProgrammer
+
+# Learn Solidity
 learn Solidity (Eth programming language):
 * https://ethereum.org/en/developers/docs/
 * https://docs.soliditylang.org/en/v0.8.9/
