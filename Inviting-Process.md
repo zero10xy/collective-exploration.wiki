@@ -1,4 +1,4 @@
-# Inviting new Devs into the community = looking [for-hire] and Inviting new Clients into the community = looking [hiring]
+# Inviting new Devs/Clients into the community = looking [for-hire]/[hiring]
 Hi,\
 i read your message about hire
 
