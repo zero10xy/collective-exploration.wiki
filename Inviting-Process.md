@@ -1,6 +1,6 @@
 # Inviting new Devs into the community = looking [for-hire]
 Hi,\
-i read your message about [for-hire]
+i read your message about hire
 
 We just open a new discord server for dev to get hire and jobs\
 You can post your info there so others can reach you
