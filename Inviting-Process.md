@@ -1,19 +1,9 @@
-# Inviting new Devs into the community = looking [for-hire]
+# Inviting new Devs into the community = looking [for-hire] and Inviting new Clients into the community = looking [hiring]
 Hi,\
 i read your message about hire
 
 We just open a new discord server for dev to get hire and jobs\
 You can post your info there so others can reach you
-
-Link: https://discord.gg/awHZtSf89q  
-If you need any help welcome to tell me\
-Wish you the best my friend
-
-# Inviting new Clients into the community = looking [hiring]
-Hi,\
-i read your message about [hiring]
-
-
 
 Link: https://discord.gg/awHZtSf89q  
 If you need any help welcome to tell me\
