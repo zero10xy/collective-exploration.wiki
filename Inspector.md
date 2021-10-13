@@ -10,5 +10,5 @@ When you see a member post a message in the wrong channel, you can do this 3 ste
 ⚠️Warning\
 You posted at the wrong channel.\
 Please remove it and repost at the correct channel or it will be removed.\
-Have a good day.\
+Have a good day.
 ***
