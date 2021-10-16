@@ -20,3 +20,4 @@ learn Solidity (Eth programming language):
 * https://medium.com/coinmonks/how-to-learn-solidity-in-30-days-78b02e503d23
 * https://www.freecodecamp.org/news/learn-solidity-blockchain-and-smart-contracts-in-a-free/
 * https://cryptozombies.io/ 
+* https://web3js.readthedocs.io/en/v1.5.2/
