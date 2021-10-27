@@ -1,7 +1,6 @@
 # Learn
 
-# Start learning to code with the basics first:
-# HTML / CSS / JavaScript
+# Start learning to code with the basics first: HTML / CSS / JavaScript
 * https://www.w3schools.com/
 * https://www.internetingishard.com/
 * https://www.khanacademy.org/computing/computer-programming/html-css
