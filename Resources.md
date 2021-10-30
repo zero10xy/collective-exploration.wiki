@@ -16,6 +16,11 @@
 * https://www.youtube.com/watch?v=W6NZfCO5SIk&ab_channel=ProgrammingwithMosh
 * https://www.youtube.com/watch?v=Qqx_wzMmFeA&ab_channel=CleverProgrammer
 
+# Learn WordPress
+* https://wordpress.org/
+* https://wordpress.com/learn/
+* https://en.wikipedia.org/wiki/WordPress
+
 # Learn Solidity
 learn Solidity (Eth programming language):
 * https://ethereum.org/en/developers/docs/
