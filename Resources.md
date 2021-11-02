@@ -15,6 +15,9 @@
 * https://www.youtube.com/watch?v=3PHXvlpOkf4&ab_channel=freeCodeCamp.org
 * https://www.youtube.com/watch?v=W6NZfCO5SIk&ab_channel=ProgrammingwithMosh
 * https://www.youtube.com/watch?v=Qqx_wzMmFeA&ab_channel=CleverProgrammer
+* https://www.khanacademy.org/computing/computer-programming/programming
+* https://www.w3schools.com/js/js_statements.asp
+* https://bytescout.com/blog/javascript-commands.html
 
 # Learn WordPress
 * https://wordpress.org/
