@@ -35,3 +35,6 @@ learn Solidity (Eth programming language):
 * https://www.freecodecamp.org/news/learn-solidity-blockchain-and-smart-contracts-in-a-free/
 * https://cryptozombies.io/ 
 * https://web3js.readthedocs.io/en/v1.5.2/
+
+# Learn Web Design
+* https://learnmobile.design/
