@@ -11,6 +11,7 @@ Link: https://discord.gg/awHZtSf89q
 * [[KPI]]
 * [[Suggesting Channels]]
 * [[Inviting Process]]
+* [[Recruiting Process]]
 * [[Suggesting Roles]]
 * [Q&A](https://github.com/zero10xy/collective-exploration/wiki/Q&A)
 * [[Inspector]]
