@@ -14,6 +14,7 @@ ok, lets start now
 * *What is your age?
 * *What is your main skill set/job? What do you do for living?
 * *What is your GitHub/LinkedIn/Fiverr/Upwork/Behance/Roblox/portfolio/pdf link/ or any other profile or own website you have to send url to show?
+
 [Interview]
 * *How did you find the community server of = "Devs For Hire & Jobs"?
 * *Why do you want to join into the team community?
