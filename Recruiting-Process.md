@@ -6,7 +6,7 @@ i see your message about want to join into the community team
 ok, so there are few questions to make clear about it\
 Are you ready for it now?
 
-ok, lets start now\
+ok, lets start now
 
 [Form]
 * *What country are you from?\
