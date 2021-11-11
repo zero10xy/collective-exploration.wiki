@@ -47,10 +47,10 @@ Hope that we can learn from each other so we can grow better as humans beings.
 [personal message]
 :dizzy:
 
-Process completed :slight_smile:
-Welcome to the team @
+Process completed :slight_smile: \
+Welcome to the team @ \
 
-Here you can check this team channels to start full collaboration = https://discord.com/channels/880546729349488741/883556786869788672
+Here you can check this team channels to start full collaboration = https://discord.com/channels/880546729349488741/883556786869788672 \
 
-If you need any help - welcome to tell me @
-Wish you the best of luck on the way
+If you need any help - welcome to tell me @\
+Wish you the best of luck on the way\
