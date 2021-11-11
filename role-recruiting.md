@@ -51,7 +51,7 @@ we should give him temporary staff role and see what he does
 if he performes well we can give him staff rule perm
 
 
-#1
+# 2
 
 **role suggestions**
 - staff role
