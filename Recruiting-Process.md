@@ -27,7 +27,7 @@ ok, lets start now
 
 ok @\
 it seems that it's look good :slight_smile: :thumbsup: \
-so you will be added into the team as a Contributor role\
+so you will be added into the team as a Contributor role
 
 5min i will finish the process of adding you into the team and will update you asap\
 
