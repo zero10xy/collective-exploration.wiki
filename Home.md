@@ -18,3 +18,4 @@ Link: https://discord.gg/awHZtSf89q
 * [[Learning Resources]]
 * [[Team Tasks Roles]]
 * [[role-recruiting]]
+* [[report-template]]
