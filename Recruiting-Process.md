@@ -8,6 +8,8 @@ Are you ready for it now?
 
 ok, lets start now
 
+# Review
+
 [Form]
 * *What country are you from?
 * *What is your time zone?
@@ -23,7 +25,7 @@ ok, lets start now
 [Show the team community tasks list to choose from] = [https://discord.com/channels/880546729349488741/888515312302047272](https://discord.com/channels/880546729349488741/888515312302047272) = #🎒team-tasks 
 * *What will be your responsibility in the team community? (please write your full description, write it in your own words to make it simple and clear)
 
-
+#join
 
 ok @\
 it seems that it's look good :slight_smile: :thumbsup: \
