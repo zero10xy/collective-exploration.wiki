@@ -33,10 +33,10 @@ so you will be added into the team as a Contributor role
 
 1. **[add the member into the team role]**
 
-2. **[adding info into the team-members channel]**
+2. **[adding info into the team-members channel]** \
 role = timezone = age = skillset = profile
 
-3. **[adding info into the team-responsibility channel]**
+3. **[adding info into the team-responsibility channel]** \
 responsibility description = team tasks icon
 
 4. **[adding welcome message into the team-announcement channel]** \
