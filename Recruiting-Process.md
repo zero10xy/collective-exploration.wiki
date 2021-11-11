@@ -39,7 +39,7 @@ role = timezone = age = skillset = profile
 3. **[adding info into the team-responsibility channel]**
 responsibility description = team tasks icon
 
-4. **[adding welcome message into the team-announcement channel]**
+4. **[adding welcome message into the team-announcement channel]** \
 :partying_face: \
 Welcome @ to the team as @🧞CONTRIBUTOR \
 Wish that you will be able to bring the best of you to grow the community in the highest way. \
