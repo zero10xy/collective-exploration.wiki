@@ -21,7 +21,7 @@ ok, lets start now
 * *How did you find the community server of = "Devs For Hire & Jobs"?
 * *Why do you want to join into the team community?
 * *How can you help to make this community better?
-* *What team tasks do you want and prefer to work on? (1sec will send you the team tasks&roles)
+* *What team tasks do you want and prefer to work on? (1sec will send you the team tasks&roles)\
 [Show the team community tasks list to choose from] = [https://discord.com/channels/880546729349488741/888515312302047272](https://discord.com/channels/880546729349488741/888515312302047272) = #🎒team-tasks 
 * *What will be your responsibility in the team community? (please write your full description, write it in your own words to make it simple and clear)
 
