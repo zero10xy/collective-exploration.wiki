@@ -1,10 +1,10 @@
-**recruiting-process** (make google form after...)\
+**recruiting-process** (make google form after...)
 
 Hi @\
 i see your message about want to join into the community team\
 
 ok, so there are few questions to make clear about it\
-Are you ready for it now?\
+Are you ready for it now?
 
 ok, lets start now\
 
