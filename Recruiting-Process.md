@@ -9,7 +9,7 @@ Are you ready for it now?
 ok, lets start now\
 
 [Form]\
-*What country are you from?\
+* *What country are you from?\
 *What is your time zone?\
 *What is your age?\
 *What is your main skill set/job? What do you do for living?\
