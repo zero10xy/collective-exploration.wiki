@@ -26,3 +26,7 @@ A: To generate your own link, click on the "Invite People" button, and in the se
 - MAX NUMBER OF USES = No limit
 
 ***
+
+# How to invite new members?
+# Where to invite new membesr?
+# What is the process to invite new members?
