@@ -40,12 +40,12 @@ role = timezone = age = skillset = profile
 responsibility description = team tasks icon
 
 4. **[adding welcome message into the team-announcement channel]**
-:partying_face:
-Welcome @ to the team as @🧞CONTRIBUTOR
-Wish that you will be able to bring the best of you to grow the community in the highest way.
-Hope that we can learn from each other so we can grow better as humans beings.
-[personal message]
-:dizzy:
+:partying_face: \
+Welcome @ to the team as @🧞CONTRIBUTOR \
+Wish that you will be able to bring the best of you to grow the community in the highest way. \
+Hope that we can learn from each other so we can grow better as humans beings. \
+[personal message] \
+:dizzy: 
 
 Process completed :slight_smile: \
 Welcome to the team @ 
