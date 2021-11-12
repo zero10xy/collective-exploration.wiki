@@ -24,6 +24,11 @@
 * https://wordpress.com/learn/
 * https://en.wikipedia.org/wiki/WordPress
 
+# Learn Python 
+* https://www.learnpython.org/
+* https://www.w3schools.com/python/
+* https://www.programiz.com/python-programming
+
 # Learn Solidity
 learn Solidity (Eth programming language):
 * https://ethereum.org/en/developers/docs/
