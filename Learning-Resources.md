@@ -29,6 +29,10 @@
 * https://www.w3schools.com/python/
 * https://www.programiz.com/python-programming
 
+# Learn MERN
+* https://dev.to/koolkishan/a-roadmap-to-learn-mern-stack-for-beginners-2l9k
+* https://medium.com/javarevisited/top-5-online-courses-to-learn-mern-stack-in-depth-9947230f194
+
 # Learn Solidity
 learn Solidity (Eth programming language):
 * https://ethereum.org/en/developers/docs/
