@@ -1,4 +1,5 @@
 :mechanic: - Inspector
+Inspectors make sure that the community is healthy and the posts are posted in the current channels and report about any problems.
 
 ***
 
