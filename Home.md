@@ -19,3 +19,4 @@ Link: https://discord.gg/awHZtSf89q
 * [[Team Tasks Roles]]
 * [[role-recruiting]]
 * [[report-template]]
+* [[🐗│job hunters🦅list📜]]
