@@ -134,6 +134,9 @@ https://www.cybercoders.com/?returnUrl=%2Fapply%2Fjobappskills%2F618243%2F%3FisR
 https://workinstartups.com/job-board/job/116706/full-stack-developer-at-teamplanner/?utm_source=adzuna&utm_medium=ppc&utm_campaign=free&utm_content=developers
 https://workinstartups.com/job-board/job/116713/front-end-developer-at-we-are-the-news/
 https://www.cybercoders.com/senior-full-stack-engineer-job-618243?posId=KM3-1659477&ad=CS2Kyle%20Martin&utm_source=candidate&utm_medium=email&utm_campaign=new-jobs2-nlCS
-
-
+https://www.cybercoders.com/
+https://workinstartups.com/
+https://www.snagajob.com/
+https://flairstech.flairshunter.com/recruiting/careers
+https://acadium.com/
 ***
