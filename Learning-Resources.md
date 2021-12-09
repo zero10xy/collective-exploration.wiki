@@ -5,6 +5,7 @@
 * https://www.internetingishard.com/
 * https://www.khanacademy.org/computing/computer-programming/html-css
 * https://www.freecodecamp.org/ 
+* https://www.theodinproject.com/
 
 # Learn JavaScript (JS)
 * https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/basic-javascript/
