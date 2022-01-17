@@ -21,3 +21,4 @@ Link: https://discord.gg/awHZtSf89q
 * [[report-template]]
 * [[🐗│job hunters🦅list📜]]
 * [[💼│links]]
+* [[🆓│free work tools]]
