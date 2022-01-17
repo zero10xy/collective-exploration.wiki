@@ -20,3 +20,4 @@ Link: https://discord.gg/awHZtSf89q
 * [[role-recruiting]]
 * [[report-template]]
 * [[🐗│job hunters🦅list📜]]
+* [[💼│links]]
