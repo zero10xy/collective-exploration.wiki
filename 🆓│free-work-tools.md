@@ -130,3 +130,6 @@
 * https://rocketreach.co/
 * https://aeroleads.com/
 * https://www.voilanorbert.com/
+
+
+* QR code generator https://www.qr-code-generator.com/
