@@ -81,3 +81,4 @@
 * https://www.glassdoor.com/
 * https://store.steampowered.com/app/1070710/Kind_Words_lo_fi_chill_beats_to_write_to/
 * https://justgetflux.com/
+* https://hirestack.ai/
